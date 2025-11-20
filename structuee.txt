@@ -1,0 +1,119 @@
+pet-health-tracker/
+├── app/
+│   ├── globals.css
+│   ├── layout.tsx
+│   ├── page.tsx
+│   ├── auth/
+│   │   ├── login/
+│   │   │   └── page.tsx
+│   │   ├── register/
+│   │   │   └── page.tsx
+│   │   └── layout.tsx
+│   ├── dashboard/
+│   │   ├── layout.tsx
+│   │   ├── page.tsx
+│   │   ├── pets/
+│   │   │   ├── page.tsx
+│   │   │   ├── [id]/
+│   │   │   │   └── page.tsx
+│   │   │   └── new/
+│   │   │       └── page.tsx
+│   │   ├── vaccinations/
+│   │   │   ├── page.tsx
+│   │   │   └── new/
+│   │   │       └── page.tsx
+│   │   ├── treatments/
+│   │   │   ├── page.tsx
+│   │   │   └── new/
+│   │   │       └── page.tsx
+│   │   └── profile/
+│   │       └── page.tsx
+│   ├── veterinarian/
+│   │   ├── layout.tsx
+│   │   ├── page.tsx
+│   │   ├── patients/
+│   │   │   └── page.tsx
+│   │   └── records/
+│   │       └── page.tsx
+│   ├── admin/
+│   │   ├── layout.tsx
+│   │   ├── page.tsx
+│   │   ├── users/
+│   │   │   └── page.tsx
+│   │   ├── clinics/
+│   │   │   └── page.tsx
+│   │   └── vaccines/
+│   │       └── page.tsx
+│   └── api/
+│       ├── auth/
+│       │   └── [...nextauth]/
+│       │       └── route.ts
+│       ├── pets/
+│       │   └── route.ts
+│       ├── vaccinations/
+│       │   └── route.ts
+│       ├── treatments/
+│       │   └── route.ts
+│       ├── reminders/
+│       │   └── route.ts
+│       └── reports/
+│           └── route.ts
+├── components/
+│   ├── ui/
+│   │   ├── button.tsx
+│   │   ├── input.tsx
+│   │   ├── modal.tsx
+│   │   ├── table.tsx
+│   │   ├── card.tsx
+│   │   └── form.tsx
+│   ├── layout/
+│   │   ├── header.tsx
+│   │   ├── sidebar.tsx
+│   │   ├── footer.tsx
+│   │   └── navigation.tsx
+│   ├── forms/
+│   │   ├── pet-form.tsx
+│   │   ├── vaccination-form.tsx
+│   │   ├── treatment-fomr.tsx
+│   │   ├── reminder-form.tsx
+│   │   └── clinic-form.tsx
+│   ├── charts/
+│   │   ├── vaccination-chart.tsx
+│   │   ├── health-chart.tsx
+│   │   └── reminder-chart.tsx
+│   └── notifications/
+│       ├── reminder-list.tsx
+│       ├── notification-bell.tsx
+│       └── alert.tsx
+├── lib/
+│   ├── supabase.ts
+│   ├── auth.ts
+│   ├── database.ts
+│   ├── validations.ts
+│   ├── utils.ts
+│   └── email-service.ts
+├── hooks/
+│   ├── usePets.ts
+│   ├── useVaccinations.ts
+│   ├── useTreatments.ts
+│   ├── useReminders.ts
+│   ├── useAuth.ts
+│   └── useNotifications.ts
+├── contexts/
+│   ├── auth-context.tsx
+│   ├── pet-context.tsx
+│   └── notification-context.tsx
+├── types/
+│   └── index.ts
+├── public/
+│   ├── icons/
+│   └── images/
+├── styles/
+│   └── globals.css
+├── middleware.ts
+├── next.config.js
+├── package.json
+├── tailwind.config.ts
+├── tsconfig.json
+├── .env.local
+└── README.md
