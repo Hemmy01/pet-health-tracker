@@ -29,7 +29,7 @@ export default function DashboardPage() {
     let cancelled = false
 
     async function loadStats() {
-      if (!user?.id) return
+      if (!user?.id) return;
       try {
         setLoadingStats(true)
         const [vaccinations, treatments] = await Promise.all([
